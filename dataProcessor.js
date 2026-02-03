@@ -28,6 +28,12 @@ async function main() {
       const remaining = Math.max(0, weeklyGoal - totalMinutes);
       console.log(`Minutes completed this week: ${totalMinutes}`);
       console.log(`Minutes remaining to goal: ${remaining}`);
+
+      if (totalMinutes >= weeklyGoal) {
+        console.log('Great job! You have met or exceeded your weekly goal.');
+      } else {
+        console.log(`Keep going! You need ${remaining} more minutes to reach your weekly goal.`);
+      }
     } else {
       console.log(`Total workout minutes: ${totalMinutes}`);
     }
